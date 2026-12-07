@@ -67,7 +67,7 @@ def invite(request):
     return JsonResponse({"id": email_id})
 ```
 
-Run slow or bulk sends from a task queue (Celery, Django-Q, RQ) rather than the request.
+Run slow sends, or many at once, from a task queue (Celery, Django-Q, RQ) rather than the request.
 
 ## Webhooks
 

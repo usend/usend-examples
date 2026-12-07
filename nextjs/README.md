@@ -122,7 +122,7 @@ export async function POST(request: Request) {
 }
 ```
 
-The file must end in `.tsx` because it contains JSX. `react` is never sent to the API: it becomes `html` (and replaces any `html` you also pass). Add `text` yourself if you want a plain-text part. `react` works the same in `usend.batch.send`, `usend.broadcasts.create` / `update` and `usend.templates.create` / `update`. Without `@react-email/render` installed, a send with `react` throws an error that says to install it.
+The file must end in `.tsx` because it contains JSX. `react` is never sent to the API: it becomes `html` (and replaces any `html` you also pass). Add `text` yourself if you want a plain-text part. `react` works the same in `usend.batch.send` and `usend.templates.create` / `update`. Without `@react-email/render` installed, a send with `react` throws an error that says to install it.
 
 > **Note**
 > Calling the uSend API from client-side code does not work by design: the API answers cross-origin browser requests only for the uSend dashboard. See [CORS](https://usend.et/docs/guides/cors).

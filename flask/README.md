@@ -67,7 +67,7 @@ See [Verify signatures](https://usend.et/docs/webhooks/verify-signatures).
 
 ## Tips
 
-- Sending inside a request blocks the response for one HTTP round trip. For bulk or non-critical mail, hand it to a task queue such as Celery or RQ.
+- Sending inside a request blocks the response for one HTTP round trip. For many emails at once or non-critical mail, hand it to a task queue such as Celery or RQ.
 - Keep `from` fixed on your verified domain.
 
 More fields: [Send emails](https://usend.et/docs/sending/emails).
